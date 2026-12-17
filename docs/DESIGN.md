@@ -23,23 +23,22 @@ V pixelovém písmu nikdy „&“, piš AND.
 | Stat | Co dělá |
 |---|---|
 | Strength | síla zásahů |
-| Agility | rychlost tahů, úhyby |
+| Agility | tempo útoků, úhyby |
 | Dexterity | přesnost, šance na zásah a kritiku |
 | Endurance | stamina (kolik akcí vydrží) |
 | Vitality | životy |
 | Charisma | přízeň davu: bonus ke zlatu, šance na milost při porážce |
 - Rozsah 1–99 (start kolem 10–15), cena bodu roste s úrovní (`upgradeCost` jako v PIXKICKERu).
-- **Typ gladiátora** (třída) se pozná podle výbavy a taktiky, ne podle pevné volby: velká zbraň a těžký pancíř = murmillo, trojzubec a síť = retiarius, rychlý lehký = thraex. Skutečné římské názvy.
+- **Typ gladiátora** (třída) se pozná podle výbavy a stylu boje, ne podle pevné volby: velká zbraň a těžký pancíř = murmillo, trojzubec a síť = retiarius, rychlý lehký = thraex. Skutečné římské názvy.
 - Nový gladiátor: jméno z IG, vzhled panáčka (barva kůže, vlasy, sandály), startovní staty podle tréninku.
 
-## Souboj
-- 1 na 1, tahový, **deterministický podle seedu** (web, bot a video přehrají stejný zápas).
-- Každé kolo si gladiátor vybere akci podle své **taktiky** (nastavené předem na webu): silný útok, rychlý útok, bodnutí, blok štítem, úhyb, odpočinek. Každá akce stojí staminu.
-- Vyčerpaný gladiátor (stamina 0) nemůže útočit a hůř se brání. Vyhrává ten, kdo hospodaří se silami.
-- **Taktika** = priorita akcí a prahy (např. „odpočívej pod 30 % staminy“, „útoč na hlavu, když má soupeř málo životů“). Jedna taktika na gladiátora, kdykoli se dá změnit na webu.
-- Konec: životy na 0 nebo vzdání (taktika „vzdej se pod 10 % životů“, ušetří smrt za cenu slávy).
-- Počet kol má strop (remíza se rozhodne podle přízně davu).
-- Kalibrace `sim/balance.mjs`: rozdíl 10 bodů ≈ 65 %, 20 ≈ 80 %, rozdíl velký, ale slabší má vždy šanci (jako LEAD v PIXKICKERu).
+## Souboj (upřesněno 17. 12.: NENÍ tahový, hráč do něj nezasahuje)
+- Souboj se **odehraje sám** v reálném čase (jako zápas ve PIXKICKERu): výsledek určují **staty, výbava a zvolený styl boje**. Hráč jen předem nastaví gladiátora.
+- Deterministický podle seedu: web, bot a video přehrají stejný souboj. Souboj se spočítá předem jako seznam událostí (výpad, zásah, blok, úhyb, únava, pád) a přehrávač ho vykreslí.
+- **Styl boje** si hráč vybere na webu (kdykoli mimo zamčený souboj), například: útočný, obranný, vyvážený, šetřící síly (vyčká a udeří na konci), divoký (vysoké riziko), showman (hraje pro dav). Styl mění, jak často gladiátor útočí, kolik staminy utrácí, jak riskuje a kolik přízně dostane.
+- Vliv statů a výbavy: zbraň určuje dosah, rychlost a sílu, štít a pancíř snižují zranění, váha snižuje staminu a rychlost, Dexterity šanci na zásah a kritiku, Agility úhyby a tempo, Endurance vydrží do konce, Vitality životy.
+- Souboj má strop délky (remíza se rozhodne přízní davu). Konec: životy na 0 nebo vzdání (styl „šetřící“ se může vzdát pod prahem, ušetří smrt za cenu slávy).
+- Kalibrace `sim/balance.mjs`: rozdíl 10 bodů ≈ 65 %, 20 ≈ 80 %, slabší má vždy šanci; ověřit i vyváženost stylů (žádný styl nesmí vyhrávat vždy, kámen-nůžky-papír: útočný > šetřící > obranný > útočný, jen mírně).
 
 ## Výbava a obchod
 - Zbraně (meč, kopí, trojzubec, sekera, kladivo, dýka), štíty, helmy, pancíř, rukavice, ochrana nohou, boty. Každá věc má profil (síla, rychlost, dosah, cena staminy, váha), požadavky na staty a cenu.
@@ -68,7 +67,7 @@ V pixelovém písmu nikdy „&“, piš AND.
 - Mapa Kolosea: aréna s pískem uprostřed, tribuny, brány, ludus (výcvik), kovárna, lazaret, obchod, hřbitov.
 - Hráči jsou na ní jako postavičky (ten, kdo má dnes souboj, stojí u brány, zraněný v lazaretu, mrtvý má hrob).
 - Kliknutí na zápas otevře **přehrávač souboje** (zpětně i živě podle rozpisu). Výsledky se neprozradí před začátkem zápasu.
-- Obrazovky: Arena (mapa a dnešní zápasy), Ranking (žebříček), Houses/Ludi (stránky škol), My gladiator (staty, taktika, výbava, deník rodu), Claim.
+- Obrazovky: Arena (mapa a dnešní zápasy), Ranking (žebříček), Houses/Ludi (stránky škol), My gladiator (staty, styl boje, výbava, deník rodu), Claim.
 
 ## Ludi (analogie národů)
 - Školy podle skutečných míst (Capua, Pompeje, Ravenna, Řím a další; seznam ověříme proti historii). Soupeření škol je vedlejší tabulka: body za výhry členů.
