@@ -4,3 +4,6 @@
 {"t": 1797589902.865476, "tool": "make_item", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "slot": "head", "cost": 6}
 {"t": 1797589903.7601593, "tool": "make_item", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "slot": "bottoms", "cost": 6}
 {"t": 1797589904.1960049, "tool": "make_item", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "slot": "shoulders", "cost": 6}
+{"t": 1797590533.3879576, "tool": "animate_character", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "anim": "fight_idle", "resp": "character: 40fdfde1-c1bc-449c-b929-8e0b8193e62f\nanimation: fight-stance-idle-8-frames\nmode: skeleton-v3\ndirections: east, west (2 jobs)\njob_ids: east=3999d563-67a4-4ed5-9590-ef6cb98ed926, west=1b55e49"}
+{"t": 1797590599.0015817, "tool": "dress_animation", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "item": "head", "cost": 0}
+{"t": 1797590603.7002914, "tool": "dress_animation", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "item": "shoulders", "cost": 9}
