@@ -37,7 +37,7 @@ def compose(body, f, weapon, shield, cfg, fist_r=4):
 if __name__ == '__main__':
     a = sys.argv[1:]; S = 3
     cfg = json.load(open(a[1])); wp = Image.open(a[2]).convert('RGBA'); sh = Image.open(a[3]).convert('RGBA')
-    fs = frames(a[0]); box = (30, 10, cfg['canvas'] + 40, 110)
+    fs = frames(a[0]); box = (24, 0, cfg["canvas"] + 44, 112)
     tiles = [compose(Image.open(f).convert('RGBA'), cfg['frames'][i], wp, sh, cfg).crop(box).resize(((box[2] - box[0]) * S, (box[3] - box[1]) * S), Image.NEAREST) for i, f in enumerate(fs)]
     tw, th = tiles[0].size; cols = 4; rows = (len(tiles) + cols - 1) // cols
     sheet = Image.new('RGBA', (tw * cols, th * rows), (190, 160, 110, 255))
