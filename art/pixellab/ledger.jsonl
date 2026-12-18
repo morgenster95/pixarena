@@ -14,3 +14,4 @@
 {"t": 1797591182.3815365, "tool": "animate_character", "anim": "strike", "mode": "skeleton-v3", "cost": 3}
 {"t": 1797591229.743, "tool": "dress_animation", "item": "held gladius+scutum", "anim": "strike"}
 {"t": 1797591581.274768, "tool": "create_image_pro_flash", "name": "weapon_sheet_1", "cost": 5, "resp": "{\n  \"background_job_id\": \"db971b7c-76ca-4607-8d6f-4563a5e8d2f1\",\n  \"image_id\": \"48cd6ed8-2a1e-551b-ac0c-6e03a735a039\",\n  \"status\": \"processing\",\n  \"source_image_id\": \"48cd6ed8-2a1e-551b-ac0c-6e03a735a"}
+{"tool":"create_image_pro_flash","name":"shield_sheet_side","cost":5,"job":"3e31ac0b-531a-4652-bc35-57b2c5ba11f7"}
