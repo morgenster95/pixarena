@@ -11,7 +11,8 @@
   "draw_order": [
     "bottoms",
     "shoulders",
-    "head"
+    "head",
+    "held"
   ],
   "slot_order_reference": [
     "bottoms",
@@ -52,7 +53,7 @@
       "slot": "bottoms",
       "name": "bronze greaves (shin guards) with knee guards, Roman gladiator, worn over the bare legs",
       "description": "bronze greaves (shin guards) with knee guards, Roman gladiator, worn over the bare legs",
-      "worn": true,
+      "worn": false,
       "folder": "items/bottoms-bronze-greaves-shin-guards-with-knee-gua-916b2740",
       "covers_hair": false
     },
@@ -63,6 +64,24 @@
       "description": "a Roman gladiator shoulder guard (galerus) of bronze",
       "worn": true,
       "folder": "items/shoulders-a-roman-gladiator-shoulder-guard-galerus-bdb27d74",
+      "covers_hair": false
+    },
+    {
+      "item_id": "a6d3bada-64b8-4511-943b-74a6c3665ae0:bottoms:item",
+      "slot": "bottoms",
+      "name": "white linen loincloth",
+      "description": "white linen loincloth",
+      "worn": true,
+      "folder": "items/bottoms-white-linen-loincloth-356c8f5b",
+      "covers_hair": false
+    },
+    {
+      "item_id": "a6d3bada-64b8-4511-943b-74a6c3665ae0:held:item",
+      "slot": "held",
+      "name": "gladius sword and scutum shield",
+      "description": "gladius sword and scutum shield",
+      "worn": true,
+      "folder": "items/held-gladius-sword-and-scutum-shield-4a0f5a24",
       "covers_hair": false
     }
   ],
@@ -85,6 +104,20 @@
           "items_on": [
             "815ff75c-2b67-4f30-b056-8cec4b2adb97",
             "f1bd3de8-9bf5-4dd3-9996-4dcde2a1fb18"
+          ]
+        }
+      }
+    },
+    {
+      "animation_group_id": "6ba3a739-6cf1-415f-83be-020c1f0e7df0",
+      "name": "strike",
+      "folder": "strike-6ba3a739",
+      "framing": {},
+      "directions": {
+        "east": {
+          "frames": 8,
+          "items_on": [
+            "a6d3bada-64b8-4511-943b-74a6c3665ae0:held:item"
           ]
         }
       }

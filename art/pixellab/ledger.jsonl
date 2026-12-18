@@ -7,3 +7,9 @@
 {"t": 1797590533.3879576, "tool": "animate_character", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "anim": "fight_idle", "resp": "character: 40fdfde1-c1bc-449c-b929-8e0b8193e62f\nanimation: fight-stance-idle-8-frames\nmode: skeleton-v3\ndirections: east, west (2 jobs)\njob_ids: east=3999d563-67a4-4ed5-9590-ef6cb98ed926, west=1b55e49"}
 {"t": 1797590599.0015817, "tool": "dress_animation", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "item": "head", "cost": 0}
 {"t": 1797590603.7002914, "tool": "dress_animation", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "item": "shoulders", "cost": 9}
+{"t": 1797590885.222657, "tool": "create_character_pro_flash", "name": "gladiator_armed_m", "cost": 7, "resp": "{\n  \"background_job_id\": \"c6854e08-9616-4d9c-9d15-4bf05078e40c\",\n  \"character_id\": \"2a46a86e-4270-49df-b24e-1ae2aef4c348\",\n  \"status\": \"processing\",\n  \"first_direction_generated\": true,\n  \"estimated_generations\": 7,\n  \"job_id\": \"c6854e08-9616-4d9c-9d"}
+{"t": 1797591027.844897, "tool": "take_apart", "char": "40fdfde1-c1bc-449c-b929-8e0b8193e62f", "cost": 26}
+{"t": 1797591053.3222544, "tool": "animate_character", "anim": "slash", "mode": "pixminimax", "resp": "character: 40fdfde1-c1bc-449c-b929-8e0b8193e62f\nanimation: pixminimax custom (lunges forward and swings the right arm in a fast diagonal slash from high to low, left arm bent holding up in front of th"}
+{"t": 1797591104.4489675, "tool": "animate_character", "anim": "slash_sk", "mode": "skeleton-v3", "resp": "character: 40fdfde1-c1bc-449c-b929-8e0b8193e62f\nanimation: sword slash\nmode: skeleton-v3 (custom motion)\ndirections: east (1 jobs)\n  east: job 4ae429e8-782d-4c9c-ba90-ad0121e087b3\ngroup: 31b6c1a5-75ca"}
+{"t": 1797591182.3815365, "tool": "animate_character", "anim": "strike", "mode": "skeleton-v3", "cost": 3}
+{"t": 1797591229.743, "tool": "dress_animation", "item": "held gladius+scutum", "anim": "strike"}

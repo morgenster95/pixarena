@@ -1,0 +1,30 @@
+{
+  "group_id": "450d6907-75da-4c95-8ce5-a6da9870a54d",
+  "states": [
+    {
+      "character": {
+        "id": "2a46a86e-4270-49df-b24e-1ae2aef4c348",
+        "name": "Idle",
+        "prompt": "a muscular, broad-built tanned bald man, bare chest, plain linen loincloth, barefoot, holding a short Roman gladiator sword (gladius) in his right hand and a large rectangular red Roman shield (scutum) with a bronze boss on his left arm, relaxed standing pose",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 2,
+        "view": "side",
+        "created_at": "2026-12-18T10:48:05.152890+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "east": "Idle/rotations/east.png",
+          "west": "Idle/rotations/west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-18T10:50:13.249164"
+}
