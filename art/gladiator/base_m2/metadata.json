@@ -7,8 +7,8 @@
         "name": "Idle",
         "prompt": "a muscular, broad-built man with tanned skin, completely bald, bare chest and arms, wearing only a plain simple Roman linen loincloth (subligaculum) tied at the waist, barefoot, plain skin, relaxed neutral standing pose",
         "size": {
-          "width": 96,
-          "height": 96
+          "width": 128,
+          "height": 128
         },
         "template_id": "mannequin",
         "directions": 2,
@@ -26,5 +26,5 @@
     }
   ],
   "export_version": "3.1",
-  "export_date": "2026-12-18T10:29:50.741598"
+  "export_date": "2026-12-18T10:33:09.360801"
 }

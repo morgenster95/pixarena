@@ -1,0 +1,70 @@
+{
+  "character": "gladiator_base_m2",
+  "canvas": {
+    "width": 128,
+    "height": 128
+  },
+  "directions": [
+    "east",
+    "west"
+  ],
+  "draw_order": [
+    "bottoms",
+    "shoulders",
+    "head"
+  ],
+  "slot_order_reference": [
+    "bottoms",
+    "shoes",
+    "knees",
+    "top",
+    "dress",
+    "waist",
+    "back",
+    "hands",
+    "arms",
+    "shoulders",
+    "hair",
+    "head",
+    "held",
+    "legwear",
+    "barding",
+    "saddle",
+    "tack"
+  ],
+  "files": {
+    "dressed": "dressed/rotations/<direction>.png and dressed/animations/<animation>/<direction>/frame_NNN.png: the character wearing the worn items",
+    "bare": "bare/...: the same without any item",
+    "items": "items/<slot>-<name>-<id>/rotations/<direction>.png and .../animations/<animation>/<direction>/frame_NNN.png: one item alone, aligned with the bare pictures; stack them bottom to top in draw_order"
+  },
+  "items": [
+    {
+      "item_id": "f1bd3de8-9bf5-4dd3-9996-4dcde2a1fb18",
+      "slot": "head",
+      "name": "a Roman gladiator helmet of bronze with a red crest and cheek guards",
+      "description": "a Roman gladiator helmet of bronze with a red crest and cheek guards",
+      "worn": true,
+      "folder": "items/head-a-roman-gladiator-helmet-of-bronze-with--baa6b585",
+      "covers_hair": true
+    },
+    {
+      "item_id": "00cab6f9-9e4d-4e32-8a0d-98334fdd062e",
+      "slot": "bottoms",
+      "name": "bronze greaves (shin guards) with knee guards, Roman gladiator, worn over the bare legs",
+      "description": "bronze greaves (shin guards) with knee guards, Roman gladiator, worn over the bare legs",
+      "worn": true,
+      "folder": "items/bottoms-bronze-greaves-shin-guards-with-knee-gua-916b2740",
+      "covers_hair": false
+    },
+    {
+      "item_id": "815ff75c-2b67-4f30-b056-8cec4b2adb97",
+      "slot": "shoulders",
+      "name": "a Roman gladiator shoulder guard (galerus) of bronze",
+      "description": "a Roman gladiator shoulder guard (galerus) of bronze",
+      "worn": true,
+      "folder": "items/shoulders-a-roman-gladiator-shoulder-guard-galerus-bdb27d74",
+      "covers_hair": false
+    }
+  ],
+  "animations": []
+}
