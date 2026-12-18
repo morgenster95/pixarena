@@ -43,3 +43,9 @@ if __name__ == '__main__':
     sheet = Image.new('RGBA', (tw * cols, th * rows), (190, 160, 110, 255))
     for i, t in enumerate(tiles): sheet.paste(t, ((i % cols) * tw, (i // cols) * th), t)
     sheet.save(a[4]); print(a[4], sheet.size)
+    if '--gif' in a:   # animace ve smyčce (ms na snímek 110), pozadí jako v ostatních náhledech
+        g = []
+        for t in tiles:
+            bg = Image.new('RGBA', t.size, (190, 160, 110, 255)); bg.alpha_composite(t); g.append(bg.convert('P', palette=Image.ADAPTIVE))
+        g[0].save(a[a.index('--gif') + 1], save_all=True, append_images=g[1:], duration=110, loop=0, disposal=2)
+        print('gif', a[a.index('--gif') + 1])
