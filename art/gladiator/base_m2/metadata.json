@@ -1,0 +1,30 @@
+{
+  "group_id": "a430a905-ef0e-44e4-a983-b21ccdac3f27",
+  "states": [
+    {
+      "character": {
+        "id": "40fdfde1-c1bc-449c-b929-8e0b8193e62f",
+        "name": "Idle",
+        "prompt": "a muscular, broad-built man with tanned skin, completely bald, bare chest and arms, wearing only a plain simple Roman linen loincloth (subligaculum) tied at the waist, barefoot, plain skin, relaxed neutral standing pose",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 2,
+        "view": "side",
+        "created_at": "2026-12-18T10:28:03.669331+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "east": "Idle/rotations/east.png",
+          "west": "Idle/rotations/west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-18T10:29:50.741598"
+}
